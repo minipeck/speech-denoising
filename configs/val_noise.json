@@ -1,0 +1,12 @@
+{
+  "noise": {
+    "families": ["white", "hum", "impulse", "metro"],
+    "metro_dir": "data/noise/metro/val"
+  },
+  "pair_generation": {
+    "seed": 2026,
+    "snrs": [-5, 0, 5, 10, 15],
+    "source_manifest": "data/val.jsonl",
+    "output": "artifacts/val_fixed"
+  }
+}

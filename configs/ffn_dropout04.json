@@ -1,0 +1,36 @@
+{
+  "seed": 42,
+  "architecture": "ffn",
+  "epochs": 10,
+  "batch_size": 256,
+  "learning_rate": 0.001,
+  "hidden_sizes": [
+    256,
+    128
+  ],
+  "noise": {
+    "families": [
+      "white",
+      "hum",
+      "impulse",
+      "metro"
+    ],
+    "metro_dir": "data/noise/metro/train"
+  },
+  "train_snrs": [
+    -5,
+    0,
+    5,
+    10,
+    15
+  ],
+  "val_pairs_manifest": "artifacts/val_fixed/manifest.jsonl",
+  "stft": {
+    "n_fft": 512,
+    "hop_length": 128
+  },
+  "device": "cpu",
+  "torch_threads": 2,
+  "dropout": 0.4,
+  "loss": "mse"
+}

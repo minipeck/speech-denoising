@@ -1,0 +1,63 @@
+{
+  "aggregation": "unweighted mean/median over utterances; dB values averaged in dB",
+  "overall": {
+    "files": 210,
+    "mean": {
+      "snr_input_db": 14.105873204075275,
+      "snr_output_db": 10.177004415769845,
+      "si_sdr_input_db": 14.115803436536327,
+      "si_sdr_output_db": 10.007506238090826,
+      "mse": 0.0005408640192462285,
+      "rms_gain": 0.9740696682530127,
+      "snr_improvement_db": -3.9288687883054303,
+      "si_sdr_improvement_db": -4.1082971984454995,
+      "stoi_input": 0.8181027345730795,
+      "stoi_output": 0.8499297918053317,
+      "stoi_improvement": 0.03182705723225217
+    },
+    "median": {
+      "snr_input_db": 3.7971466337143625,
+      "snr_output_db": 10.875156625431966,
+      "si_sdr_input_db": 3.7773931171581876,
+      "si_sdr_output_db": 10.849412090839119,
+      "mse": 0.00033211817390531393,
+      "rms_gain": 0.9834430117192089,
+      "snr_improvement_db": 5.603960048147354,
+      "si_sdr_improvement_db": 5.431473128605319,
+      "stoi_input": 0.8248631033887465,
+      "stoi_output": 0.8657647089359363,
+      "stoi_improvement": 0.021167759801187236
+    }
+  },
+  "groups": {
+    "all": {
+      "files": 210,
+      "mean": {
+        "snr_input_db": 14.105873204075275,
+        "snr_output_db": 10.177004415769845,
+        "si_sdr_input_db": 14.115803436536327,
+        "si_sdr_output_db": 10.007506238090826,
+        "mse": 0.0005408640192462285,
+        "rms_gain": 0.9740696682530127,
+        "snr_improvement_db": -3.9288687883054303,
+        "si_sdr_improvement_db": -4.1082971984454995,
+        "stoi_input": 0.8181027345730795,
+        "stoi_output": 0.8499297918053317,
+        "stoi_improvement": 0.03182705723225217
+      },
+      "median": {
+        "snr_input_db": 3.7971466337143625,
+        "snr_output_db": 10.875156625431966,
+        "si_sdr_input_db": 3.7773931171581876,
+        "si_sdr_output_db": 10.849412090839119,
+        "mse": 0.00033211817390531393,
+        "rms_gain": 0.9834430117192089,
+        "snr_improvement_db": 5.603960048147354,
+        "si_sdr_improvement_db": 5.431473128605319,
+        "stoi_input": 0.8248631033887465,
+        "stoi_output": 0.8657647089359363,
+        "stoi_improvement": 0.021167759801187236
+      }
+    }
+  }
+}
